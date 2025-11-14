@@ -22,6 +22,7 @@ public class HomeController : Controller
         return View();
     }
 
+    [HttpPost]
     public IActionResult Upload(IFormFile imageFile, string password)
     {
         var fileName = $"{Guid.NewGuid()}-{imageFile.FileName}";
